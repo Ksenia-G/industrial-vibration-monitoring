@@ -15,4 +15,5 @@ venv/
 
 
 /random_stuff
-/data
+/notebooks/eda_rev1.ipynb
+/training/logreg.ipynb

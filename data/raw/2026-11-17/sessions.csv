@@ -1,0 +1,11 @@
+file,class,tool,action,material,notes
+idle__hold_perforator__01.csv,idle,perforator,hold_off,,"tool off, working grip, bit pointing at the block but not touching"
+hand__hold_perforator__02.csv,hand_motion,perforator,hold_off,,"tool off, moving the tool toward the block and back, bit does not touch"
+perforator__concrete__down__03.csv,perforator,perforator,hammer,concrete,"from above, normal pressure, hammer mode"
+perforator__concrete__side__04.csv,perforator,perforator,hammer,concrete,"into the side of the block, bit horizontal"
+perforator__concrete__hard__05.csv,perforator,perforator,hammer,concrete,"from above, hard pressure"
+perforator__concrete__light__06.csv,perforator,perforator,hammer,concrete,"from above, light pressure, impacts still present"
+perforator__concrete__short__07.csv,perforator,perforator,hammer,concrete,"short bursts, bit moved between them, motor stays on"
+perforator__concrete__long__08.csv,perforator,perforator,hammer,concrete,"one long press from above, bit stays in contact; rewritten after a failed start"
+,mount,right_hand,,,"same instruction as 2026-11-15: right wrist, MPU on top standing vertically on the board, USB connector roughly parallel to the fingers"
+,subject,person_2,,,"2026-11-17 recordings are a different person from 2026-11-15. 2026-11-15 is person_1."

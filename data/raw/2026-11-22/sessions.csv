@@ -1,0 +1,15 @@
+file,class,tool,action,material,notes
+idle__hold_drillB__01.csv,idle,drill_B,hold_off,,"tool off, working grip, bit pointing at the board but not touching. Model name not recorded"
+hand__hold_drillB__02.csv,hand_motion,drill_B,hold_off,,"tool off, moving the tool toward the board and back, bit does not touch"
+drillB__wood__drill__03.csv,drill,drill_B,drill,wood,"from above, normal pressure"
+drillB__wood__drill_side__04.csv,drill,drill_B,drill,wood,"side face, bit horizontal"
+drillB__wood__drill_hard__05.csv,drill,drill_B,drill,wood,"from above, hard pressure"
+drillB__wood__drill_light__06.csv,drill,drill_B,drill,wood,"from above, light pressure, bit still cutting"
+drillB__wood__drill_short__07.csv,drill,drill_B,drill,wood,"short holes in a row, motor stays on"
+hammer__concrete__steady__01.csv,hammer,hammer,hit,concrete,steady rhythm
+hammer__concrete__hard__02.csv,hammer,hammer,hit,concrete,"harder hits, same rhythm"
+hammer__concrete__light__03.csv,hammer,hammer,hit,concrete,"lighter hits on the block, steady rhythm"
+hammer__concrete__fast__04.csv,hammer,hammer,hit,concrete,"faster rhythm, normal force"
+hammer__concrete__slow__05.csv,hammer,hammer,hit,concrete,"about one hit per second, normal force"
+,mount,right_hand,,,"same instruction as 2026-11-15: right wrist, MPU on top standing vertically on the board, USB connector roughly parallel to the fingers"
+,subject,person_1,,,"same person as the Hilda day 2026-11-15, not the perforator day"
